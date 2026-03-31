@@ -1,0 +1,13 @@
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+  main:
+    allow-bean-definition-overriding: true
+
+logging:
+  level:
+    org.springframework.amqp: INFO
+    com.example.rabbitdemo: DEBUG

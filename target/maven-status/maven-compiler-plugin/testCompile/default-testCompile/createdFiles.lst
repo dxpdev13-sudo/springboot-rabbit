@@ -1,0 +1,5 @@
+com\example\rabbitdemo\controller\RabbitControllerTest.class
+com\example\rabbitdemo\RabbitConfigTest.class
+com\example\rabbitdemo\service\ReceiverAnnotationTest.class
+com\example\rabbitdemo\service\SenderTest.class
+com\example\rabbitdemo\service\TopicSenderTest.class
